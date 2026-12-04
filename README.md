@@ -1,49 +1,60 @@
-## Oasis Infobyte Internship 
+## Oasis Infobyte - DATA SCIENCE INTERNSHP
+Welcome to my GitHub repository! This repository contains the projects completed as part of my Oasis Infobyte Data Science Internship.
 
-# Iris Flower Classification Using Machine Learning
+## About Me 
+I am a BCS graduate and aspiring data Scientist with an interest in Python, Data Aalysis, and Machine Learning.
 
-### Project Description:-
-Developed a Machine Learning Classification model to predict Iris flower species (Setosa, Vericolor, Virginica) Using physical Meansuremnets.
+Internship Details
+. Organization: Oasis Infobyte
+. Track: Data Science
+. Domain: Data Science And Machine Learning
 
-## Technologies Used
-. Python
-. Pandas
-. NumPy
-. Matplotlib
-. Seaborn
-. Scikit-learn
-. Jupyter Notebook
 
-# Machine Learning Algorithms
-1. Logistic Regression
-2. K-Nearest Neighbors
-3. Decision Tree Classifier
+## Project
+Task 1: Iris Flower Classification
+. Status: Completed
+. Algorithms: Logistic Regression, K-Nearest Neighbors (KNN), Decision Tree
+. Best Model: Logistic Regression 
+. Accuracy: 93:33%
+. Tools: Python, Pandas, NumPy, Scikit-Learn, Matplotlib, Seborn
 
-# Project Workflow
-1. Dataset Loading
-2. Exploratory Data Analysis (EDA)
-3. Data Visualization
-4. Feature Selection
-5. Train-Test Split (80:20)
-6. Model Training
-7. Model Evaluation
-8. Confusion Matrix
-9. Classification Report
-10. Best Model Selection
-11. New Flower Prediction
+Task 2: Unemployment Analysis With Python
+. Status: Upcoming
+. Tools: Python, Pandas, Matplotlib, Seaborn
 
-## Model Accuracy
-. Logistic Regression: 93.33%
-. KNN: 93.33%
-. Decision Tree: 93.33%
 
-## Best Model 
-Logistic Regression Was Selected Based on balanced recall across all three Iris species.
+Task 3: Car Price Prediction with Machine Learning
+. Status: Upcoming
+. Tools: Python, Pandas, NumPy, Scikit-learn
 
-# DataSet
-Built-in Iris Dataset from Scikit-learn.
+## Technologies
+1. Python
+2. Jupyter Notebook
+3. NumPy
+4. Pandas
+5. Matplotlib
+6. Seaborn
+7. Scikit-learn
+8. Machine Learning
 
-# Conclusion 
-Successfully developed and evaluated multiple Classification algorithms to predict Iris flower species with 93.33% test accuracy
+## Objective
+to gain practical experience in data Science,
+data analysis, Data Visualization and Machine Learning through real-world projects.
 
-## Author: Rohit Alhat
+## Repository Structure
+OIBSIP/
+|
+|---
+DataScience-Task1-IrisFlowerClassification/
+|
+|---
+DataScience-Task2-UnemploymentAnalysis/
+|
+|--
+DataScience-Task3-CarPricePradiction/
+|
+|
+___README.md
+
+## Connect With Me
+Thank you for visiting my Repository!
