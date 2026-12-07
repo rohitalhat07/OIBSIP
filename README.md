@@ -19,12 +19,12 @@ Task 1: Iris Flower Classification
 . Tools: Python, Pandas, NumPy, Scikit-Learn, Matplotlib, Seborn
 
 Task 2: Unemployment Analysis With Python
-. Status: Upcoming
+. Status: Completed
 . Tools: Python, Pandas, Matplotlib, Seaborn
 
 
 Task 3: Car Price Prediction with Machine Learning
-. Status: Upcoming
+. Status: Completed
 . Tools: Python, Pandas, NumPy, Scikit-learn
 
 ## Technologies
